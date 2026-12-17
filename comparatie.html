@@ -7,44 +7,66 @@
 <meta name="description" content="Raționalism vs empirism: asemănări și deosebiri între Descartes și Locke, cu o dezbatere interactivă și formule gata de folosit la eseu.">
 <meta property="og:title" content="Asemănări și deosebiri · Cunoașterea">
 <meta property="og:description" content="Raționalism vs empirism: asemănări și deosebiri între Descartes și Locke, cu o dezbatere interactivă și formule gata de folosit la eseu.">
-<meta name="theme-color" content="#1d3fb8">
-<link rel="icon" href="data:image/svg+xml,<svg viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'><rect x='7' y='4' width='27' height='32' rx='4' fill='%23fff' stroke='%231d3fb8' stroke-width='2.5'/><path d='M13 4v32' stroke='%23d4253b' stroke-width='2'/><path d='M17 13h12M17 19h12M17 25h8' stroke='%231d3fb8' stroke-width='2.2' stroke-linecap='round'/><g fill='%231d3fb8'><circle cx='7' cy='10' r='2.2'/><circle cx='7' cy='18' r='2.2'/><circle cx='7' cy='26' r='2.2'/><circle cx='7' cy='34' r='2.2'/></g></svg>">
+<meta name="theme-color" content="#2340d9">
+<link rel="icon" href="data:image/svg+xml,<svg viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'><rect width='40' height='40' rx='11' fill='%232340d9'/><circle cx='28' cy='12.5' r='5.5' fill='%23ffc83d'/><path d='M8 32h7v-6h7v-6h7v-6' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:opsz,wght@8..60,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
-<script>try{var t=(JSON.parse(localStorage.getItem('cunoasterea-v2')||'{}')||{}).theme;if(t&&t!=='auto')document.documentElement.dataset.theme=t}catch(e){}</script>
 <script>new MutationObserver(function(){document.querySelectorAll('.stack td:not([data-l])').forEach(function(c){var i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;var h=c.closest('table').rows[0].cells[i];c.dataset.l=h?h.textContent:''})}).observe(document,{childList:true,subtree:true})</script>
 </head>
-<body>
+<body data-page="comparatie">
 <a class="skip" href="#main">Sari la conținut</a>
-<header class="site-head">
- <div class="wrap">
-  <div class="head-row">
-   <a class="brand" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="4" width="27" height="32" rx="4" fill="#fff" stroke="#1d3fb8" stroke-width="2.5"/><path d="M13 4v32" stroke="#d4253b" stroke-width="2"/><path d="M17 13h12M17 19h12M17 25h8" stroke="#1d3fb8" stroke-width="2.2" stroke-linecap="round"/><g fill="#1d3fb8"><circle cx="7" cy="10" r="2.2"/><circle cx="7" cy="18" r="2.2"/><circle cx="7" cy="26" r="2.2"/><circle cx="7" cy="34" r="2.2"/></g></svg><span><b>Cunoașterea</b><small>filosofie · pregătire pentru test</small></span></a>
-   <a class="pill" id="prog-pill" href="index.html#progres" aria-label="Progresul tău"></a>
-   <button class="icon-btn" id="theme-btn" data-act="theme" aria-label="Schimbă tema"></button>
-  </div>
-  <nav class="nav-row scroll" aria-label="Navigare"><a href="index.html">Acasă</a><a href="surse.html" data-ch="surse"><span class="n">1</span>Surse</a><a href="platon.html" data-ch="platon"><span class="n">2</span>Platon</a><a href="descartes.html" data-ch="descartes"><span class="n">3</span>Descartes</a><a href="locke.html" data-ch="locke"><span class="n">4</span>Locke</a><a href="comparatie.html" aria-current="page" data-ch="comparatie"><span class="n">5</span>Comparație</a><span class="sep" aria-hidden="true"></span><a href="exercitii.html">Exerciții</a><a href="cartonase.html">Cartonașe</a><a href="test.html">Test</a><a href="fisa.html">Fișa de 1 minut</a></nav>
+<header class="top">
+ <div class="wrap row">
+  <a class="brand" href="index.html" aria-label="Cunoașterea, prima pagină"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#2340d9"/><circle cx="28" cy="12.5" r="5.5" fill="#ffc83d"/><path d="M8 32h7v-6h7v-6h7v-6" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Cunoașterea</span></a>
+  <nav class="links" aria-label="Navigare">
+   <details class="dd cur"><summary>Capitole</summary><div class="dd-menu"><a class="nl" href="surse.html" data-ch="surse"><span class="num">1</span><span><b>Sursele cunoașterii</b><small>Rațiune sau simțuri: raționalism și empirism</small></span><span class="st"></span></a><a class="nl" href="platon.html" data-ch="platon"><span class="num">2</span><span><b>Platon: linia adevărului</b><small>Cele 4 trepte ale cunoașterii și peștera</small></span><span class="st"></span></a><a class="nl" href="descartes.html" data-ch="descartes"><span class="num">3</span><span><b>Descartes: metoda îndoielii</b><small>Îndoiala, cogito, ideile înnăscute, cele 4 reguli</small></span><span class="st"></span></a><a class="nl" href="locke.html" data-ch="locke"><span class="num">4</span><span><b>Locke: tabula rasa</b><small>Tabula rasa și respingerea ideilor înnăscute</small></span><span class="st"></span></a><a class="nl" href="comparatie.html" data-ch="comparatie" aria-current="page"><span class="num">5</span><span><b>Asemănări și deosebiri</b><small>Raționalism vs empirism, gata de eseu</small></span><span class="st"></span></a></div></details>
+   <a href="exercitii.html">Exerciții</a><a href="cartonase.html">Cartonașe</a><a href="test.html">Test</a><a href="fisa.html">Fișă</a>
+  </nav>
+  <a class="prog" id="prog" href="index.html#progres" aria-label="Progresul tău"></a>
+  <button class="menu-btn" data-act="menu" aria-expanded="false" aria-controls="drawer" aria-label="Meniu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+ <div class="drawer" id="drawer" hidden>
+  <h4>Capitole</h4><a class="nl" href="surse.html" data-ch="surse"><span class="num">1</span><span><b>Sursele cunoașterii</b><small>Rațiune sau simțuri: raționalism și empirism</small></span><span class="st"></span></a><a class="nl" href="platon.html" data-ch="platon"><span class="num">2</span><span><b>Platon: linia adevărului</b><small>Cele 4 trepte ale cunoașterii și peștera</small></span><span class="st"></span></a><a class="nl" href="descartes.html" data-ch="descartes"><span class="num">3</span><span><b>Descartes: metoda îndoielii</b><small>Îndoiala, cogito, ideile înnăscute, cele 4 reguli</small></span><span class="st"></span></a><a class="nl" href="locke.html" data-ch="locke"><span class="num">4</span><span><b>Locke: tabula rasa</b><small>Tabula rasa și respingerea ideilor înnăscute</small></span><span class="st"></span></a><a class="nl" href="comparatie.html" data-ch="comparatie" aria-current="page"><span class="num">5</span><span><b>Asemănări și deosebiri</b><small>Raționalism vs empirism, gata de eseu</small></span><span class="st"></span></a>
+  <h4>Exersează</h4><div class="tools"><a href="exercitii.html">Exerciții</a><a href="cartonase.html">Cartonașe</a><a href="test.html">Test</a><a href="fisa.html">Fișă</a></div>
  </div>
 </header>
 <main id="main">
-<header class="hero paper"><div class="wrap hero-grid">
+<header class="hero"><div class="wrap hero-in">
  <div>
-  <div class="steps-dots" aria-label="Capitole"><a class="" href="surse.html" data-ch="surse" aria-label="Capitolul 1">1</a><i></i><a class="" href="platon.html" data-ch="platon" aria-label="Capitolul 2">2</a><i></i><a class="" href="descartes.html" data-ch="descartes" aria-label="Capitolul 3">3</a><i></i><a class="" href="locke.html" data-ch="locke" aria-label="Capitolul 4">4</a><i></i><a class="cur" href="comparatie.html" data-ch="comparatie" aria-label="Capitolul 5">5</a></div>
-  <div class="kicker">Capitolul 5 · notița „asem. + deoseb. la test”</div>
+  <nav class="crumbs" aria-label="Unde ești"><a href="index.html">Acasă</a><span aria-hidden="true">›</span><span>Capitolul 5 din 5</span></nav>
   <h1>Asemănări și deosebiri</h1>
   <p class="lead">Profesorul a anunțat că la test vin asemănări și deosebiri. Aici le ai pe toate, plus formula de frază care îți structurează răspunsul.</p>
-  <div class="meta"><span>⏱ cam 10 minute</span><span>4 întrebări de test</span></div>
+  <div class="facts"><span>Notița „asem. + deoseb. la test”</span><span>10 minute de citit</span><span><span data-count="comparatie"></span> exerciții</span></div>
+  <div class="btns"><a class="btn light" href="#citeste">Începe lectura</a><button class="btn line" data-act="practice" data-topic="comparatie" data-n="10">Exersează direct</button></div>
  </div>
- <div class="goals"><h3>După capitolul ăsta vei ști</h3><ul><li>Cel puțin 2 asemănări între raționalism și empirism</li><li>Cel puțin 3 deosebiri, cu filosoful potrivit</li><li>Punctul central de contradicție</li><li>Cum formulezi răspunsul la eseu</li></ul></div>
+ <div class="hero-art"><svg viewBox="0 0 480 360" role="img" aria-label="O balanță în echilibru: în talerul din stânga, Descartes, cu figuri geometrice (rațiunea); în talerul din dreapta, Locke, cu un ochi (simțurile).">
+<defs><clipPath id="c-c"><rect width="480" height="360" rx="28"/></clipPath></defs>
+<g clip-path="url(#c-c)">
+<rect width="480" height="360" fill="#ffd257"/>
+<circle cx="240" cy="150" r="150" fill="#ffe08a"/>
+<rect x="160" y="306" width="160" height="22" rx="11" fill="#13207a"/>
+<path d="M228 306L234 104H246L252 306Z" fill="#13207a"/>
+<rect x="84" y="96" width="312" height="12" rx="6" fill="#13207a"/>
+<circle cx="240" cy="100" r="15" fill="#2340d9" stroke="#13207a" stroke-width="5"/>
+<path d="M96 108L60 208M96 108L132 208M384 108L348 208M384 108L420 208" stroke="#13207a" stroke-width="3"/>
+<path d="M44 208H148C148 236 124 252 96 252 68 252 44 236 44 208Z" fill="#2340d9"/>
+<path d="M332 208H436C436 236 412 252 384 252 356 252 332 236 332 208Z" fill="#2340d9"/>
+<path d="M96 158L120 200H72Z" fill="#fff"/><circle cx="114" cy="186" r="13" fill="none" stroke="#fff" stroke-width="4"/>
+<path d="M356 186c14-22 42-22 56 0-14 22-42 22-56 0z" fill="#fff"/><circle cx="384" cy="186" r="10" fill="#2340d9"/>
+<g font-family="Fraunces,Georgia,serif" font-size="22" font-weight="700" fill="#13207a" text-anchor="middle"><text x="96" y="284">Descartes</text><text x="384" y="284">Locke</text></g>
+<g font-family="Inter,sans-serif" font-size="13" font-weight="600" fill="#3d4670" text-anchor="middle"><text x="96" y="304">rațiunea</text><text x="384" y="304">simțurile</text></g>
+</g></svg></div>
 </div></header>
+<div class="steps-wrap"><nav class="wrap steps" aria-label="Capitole"><a href="surse.html" data-ch="surse"><span class="num">1</span>Surse</a><a href="platon.html" data-ch="platon"><span class="num">2</span>Platon</a><a href="descartes.html" data-ch="descartes"><span class="num">3</span>Descartes</a><a href="locke.html" data-ch="locke"><span class="num">4</span>Locke</a><a href="comparatie.html" data-ch="comparatie" aria-current="page"><span class="num">5</span>Comparație</a></nav></div>
 <div class="wrap doc">
  <nav class="toc" data-w="toc" aria-label="Cuprins"></nav>
- <article class="prose">
+ <article class="prose" id="citeste">
+  <div class="goals"><h3>După capitolul ăsta vei ști</h3><ul><li>Cel puțin 2 asemănări între raționalism și empirism</li><li>Cel puțin 3 deosebiri, cu filosoful potrivit</li><li>Punctul central de contradicție</li><li>Cum formulezi răspunsul la eseu</li></ul></div>
 <h2 id="dezbatere">Descartes vs Locke: o dezbatere imaginară</h2>
 <p>Alege o temă și ascultă ce ar spune fiecare. Sub replici e ce trebuie să reții pentru test. <span class="small mut">(Dialog imaginar, idei parafrazate.)</span></p>
-<div class="debate" data-w="debate"></div>
+<div class="lab debate" data-w="debate"></div>
 
 <h2 id="asemanari">Ce au în comun și ce îi desparte</h2>
 <div class="venn">
@@ -85,15 +107,17 @@
 </div>
 
   <section class="endcap">
-   <div data-w="quiz" data-ids="c1,c2,c3,c4"></div>
+   <div class="cta" data-w="chpractice" data-topic="comparatie"></div>
    <div data-w="done" data-ch="comparatie"></div>
    <nav class="pager" aria-label="Capitole"><a href="locke.html"><small>← Capitolul 4</small><b>Locke: tabula rasa</b></a><a class="next" href="exercitii.html"><small>Mai departe →</small><b>Exerciții din toată materia</b></a></nav>
   </section>
  </article>
 </div>
 </main>
-<footer class="site-foot"><div class="wrap"><span>Făcut după notițele din caiet: Platon, Descartes, Locke (fără Kant). Ce e marcat „În plus” nu e în notițe.</span><span>Progresul se salvează doar în browserul tău.</span></div></footer>
+<footer class="foot"><div class="wrap"><span><b>Cunoașterea</b> · după notițele din caiet: Platon, Descartes, Locke (fără Kant). Ce e marcat „În plus” nu e în notițe.</span><span>Progresul se salvează doar în browserul tău.</span></div></footer>
+<div class="ses" id="ses" hidden role="dialog" aria-modal="true" aria-label="Exersare"></div>
 <script src="assets/data.js"></script>
+<script src="assets/bank.js"></script>
 <script src="assets/app.js"></script>
 </body>
 </html>
